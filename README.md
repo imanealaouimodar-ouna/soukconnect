@@ -135,6 +135,7 @@ La démarche privilégie :
 | Nom complet | GitHub | Rôle au TP1 |
 |---|---|---|
 | Imane ALAOUI MODAR | [@imanealaouimodar-ouna](https://github.com/imanealaouimodar-ouna) | Pilote |
+| Binome | [] | Copilote |
 
 ## Contexte académique
 
